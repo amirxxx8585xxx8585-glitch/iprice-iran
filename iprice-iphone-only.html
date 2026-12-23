@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080d18">
+<title>iPrice Iran | قیمت آیفون</title>
+<style>
+:root{--bg:#080d18;--panel:rgba(255,255,255,.075);--line:rgba(255,255,255,.13);--txt:#f4f7ff;--muted:#9ba8bd;--gold:#e9c46a;--blue:#77b7ff;--green:#57d6a0}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 12% 0%,#20304b 0,transparent 36%),radial-gradient(ellipse at 90% 15%,#352b45 0,transparent 28%),var(--bg);color:var(--txt);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Tahoma,sans-serif}
+.wrap{max-width:1100px;margin:auto;padding:22px 16px 50px}.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:24px}.brand{display:flex;align-items:center;gap:12px}.logo{width:48px;height:48px;border-radius:16px;background:linear-gradient(135deg,#e9c46a,#fff0b5);color:#182033;display:grid;place-items:center;font-weight:900;font-size:19px}.brand h1{font-size:21px;margin:0}.brand p,.muted{margin:4px 0 0;color:var(--muted);font-size:12px}.status{border:1px solid var(--line);border-radius:999px;padding:9px 13px;color:var(--muted);font-size:12px;background:var(--panel)}
+.hero,.section,.card{border:1px solid var(--line);background:var(--panel);backdrop-filter:blur(16px);box-shadow:0 15px 55px #0004;border-radius:22px}.hero{padding:25px;margin-bottom:18px}.hero h2{margin:0 0 8px;font-size:clamp(23px,4vw,32px)}.hero strong{color:var(--gold)}.hero p{color:var(--muted);line-height:1.9;margin:0;font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0}.card{padding:17px}.card small{color:var(--muted)}.card b{display:block;font-size:23px;margin-top:12px}.gold{color:var(--gold)}.blue{color:var(--blue)}.green{color:var(--green)}
+.section{padding:19px;margin-top:16px}.head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:14px}.head h3{margin:0;font-size:18px}.controls{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}.controls input,.controls select,.field input,.field select{background:#111a2a;color:var(--txt);border:1px solid var(--line);border-radius:11px;padding:10px;font:inherit;min-width:0}.controls input{flex:1;min-width:170px}.tablewrap{overflow:auto;border:1px solid var(--line);border-radius:14px}table{border-collapse:collapse;width:100%;min-width:790px;font-size:13px}th,td{text-align:right;padding:12px;border-bottom:1px solid var(--line);white-space:nowrap}th{color:var(--muted);background:#ffffff08}tr:last-child td{border-bottom:0}.pill{display:inline-block;padding:5px 8px;border-radius:8px;font-size:11px;background:#ffffff12}.yes{color:var(--green)}.no{color:var(--gold)}.empty{text-align:center;color:var(--muted);padding:24px}
+.note{padding:12px 14px;border:1px solid #e9c46a45;background:#e9c46a10;border-radius:13px;color:#e8d8ae;font-size:12px;line-height:1.9;margin-top:13px}
+.formgrid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:9px}.field{display:flex;flex-direction:column;gap:6px;color:var(--muted);font-size:12px}.field input,.field select{width:100%}button{border:1px solid var(--line);background:#ffffff0b;color:var(--txt);padding:10px 14px;border-radius:11px;font:inherit;cursor:pointer}button.primary{background:linear-gradient(135deg,#d9b45c,#f4dfa0);color:#171d2a;border:0;font-weight:800}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.sources a{color:var(--blue);text-decoration:none}.sources li{margin:8px 0;color:var(--muted);font-size:12px;line-height:1.8}
+footer{text-align:center;color:var(--muted);font-size:11px;line-height:2;margin-top:25px}
+@media(max-width:720px){.grid{grid-template-columns:1fr}.formgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.wrap{padding:14px 11px 38px}.section{padding:14px}}
+@media(max-width:390px){.formgrid{grid-template-columns:1fr}}
+</style></head>
+<body><main class="wrap">
+<header class="top"><div class="brand"><div class="logo">iP</div><div><h1>iPrice Iran</h1><p>مرجع مقایسه قیمت آیفون در ایران</p></div></div><div class="status" id="stamp">● داده‌های بازار</div></header>
+<section class="hero"><h2>قیمت آیفون، <strong>شفاف و قابل مقایسه</strong></h2><p>قیمت نسخه رجیسترشده، بدون رجیستری و هزینه رجیستری را جداگانه ببین. مدل و ظرفیت را جست‌وجو کن و قیمت‌ها را با منبع بررسی کن.</p></section>
+<div class="grid">
+<div class="card"><small>تعداد مدل‌های ثبت‌شده</small><b class="gold" id="count">۰</b></div>
+<div class="card"><small>کمترین قیمت ثبت‌شده</small><b class="blue" id="minPrice">—</b></div>
+<div class="card"><small>آخرین ویرایش داده‌ها</small><b class="green" style="font-size:16px" id="dateText">—</b></div>
+</div>
+<section class="section"><div class="head"><h3>فهرست قیمت آیفون</h3><span class="muted">مبالغ به تومان</span></div>
+<div class="controls"><input id="q" placeholder="جست‌وجوی مدل آیفون..." oninput="render()"><select id="cap" onchange="render()"><option value="">همه ظرفیت‌ها</option><option>128GB</option><option>256GB</option><option>512GB</option><option>1TB</option><option>2TB</option></select><select id="state" onchange="render()"><option value="">همه وضعیت‌ها</option><option>رجیستر شده</option><option>بدون رجیستری</option></select></div>
+<div class="tablewrap"><table><thead><tr><th>مدل</th><th>ظرفیت</th><th>قیمت رجیستر شده</th><th>قیمت بدون رجیستری</th><th>هزینه رجیستری</th><th>منبع</th></tr></thead><tbody id="rows"></tbody></table></div>
+<div class="note">قیمت فروشگاهی و هزینه قانونی رجیستری دو عدد متفاوت‌اند. هزینه رجیستری به ارزش گمرکی، روش ورود و مقررات روز وابسته است؛ اختلاف قیمت دو گوشی را نباید خودکار هزینه رجیستری فرض کرد. خانه‌های خالی یعنی منبع قابل اتکایی برای همان مدل/ظرفیت/وضعیت پیدا نشده است.</div>
+</section>
+<section class="section"><div class="head"><h3>افزودن یا اصلاح قیمت</h3><span class="muted">اطلاعات شخصی در همین مرورگر ذخیره می‌شود</span></div>
+<div class="formgrid">
+<label class="field">مدل<input id="model" placeholder="مثلاً iPhone 17 Pro Max"></label>
+<label class="field">ظرفیت<select id="capacity"><option>128GB</option><option>256GB</option><option>512GB</option><option>1TB</option><option>2TB</option></select></label>
+<label class="field">قیمت رجیسترشده<input id="registered" inputmode="numeric" placeholder="تومان"></label>
+<label class="field">قیمت بدون رجیستری<input id="unregistered" inputmode="numeric" placeholder="تومان"></label>
+<label class="field">هزینه رجیستری<input id="fee" inputmode="numeric" placeholder="تومان"></label>
+</div><div class="formgrid" style="margin-top:9px"><label class="field" style="grid-column:span 2">لینک منبع قیمت<input id="source" placeholder="https://..."></label><label class="field" style="grid-column:span 2">توضیح / تاریخ بررسی<input id="detail" placeholder="مثلاً بررسی‌شده در فروشگاه"></label></div>
+<div class="actions"><button class="primary" onclick="add()">ذخیره ردیف</button><button onclick="backup()">دریافت پشتیبان</button><button onclick="resetData()">بازگردانی داده اولیه</button></div>
+</section>
+<section class="section sources"><div class="head"><h3>منابع بررسی قیمت</h3></div><ul>
+<li><a href="https://www.mobile.ir/phones/prices.aspx" target="_blank" rel="noopener">مرجع موبایل ایران (mobile.ir)</a> — فهرست قیمت فروشندگان و وضعیت رجیستری برخی آگهی‌ها.</li>
+<li><a href="https://nabzedigital.ir/" target="_blank" rel="noopener">نبض دیجیتال</a> — گزارش‌های مقایسه قیمت بازار و وضعیت دستگاه.</li>
+<li><a href="https://www.shahrsakhtafzar.com/" target="_blank" rel="noopener">شهر سخت‌افزار</a> — گزارش تعرفه‌ها و هزینه‌های گمرکی؛ ارقام باید با مقررات روز تطبیق داده شوند.</li>
+</ul><p class="muted">نسخه فعلی برای نمایش ساختار و مدیریت داده‌هاست. قیمت‌ها خودکار از این سایت‌ها دریافت نمی‌شوند؛ برای قیمت زنده باید منبع داده با API یا مجوز دسترسی پایدار به آن متصل شود.</p></section>
+<footer>iPrice Iran · فقط قیمت آیفون · قبل از خرید، موجودی، ظرفیت و وضعیت رجیستری را از فروشنده تأیید کن.</footer>
+</main>
+<script>
+const initial=[
+{m:'iPhone 17 Pro Max',c:'256GB',r:613000000,u:null,f:null,s:'https://nabzedigital.ir/',d:'نمونه قیمت گزارش‌شده؛ نیازمند تأیید فروشنده'},
+{m:'iPhone 17 Pro Max',c:'256GB',r:null,u:373000000,f:null,s:'https://nabzedigital.ir/',d:'کف بازه قیمت بدون رجیستری گزارش‌شده'},
+{m:'iPhone 17 Pro Max',c:'512GB',r:null,u:429000000,f:null,s:'https://nabzedigital.ir/',d:'کف بازه قیمت بدون رجیستری گزارش‌شده'},
+{m:'iPhone 17 Pro',c:'256GB',r:585000000,u:null,f:null,s:'https://nabzedigital.ir/',d:'نمونه قیمت گزارش‌شده؛ نیازمند تأیید فروشنده'},
+{m:'iPhone 17 Pro',c:'256GB',r:null,u:370000000,f:null,s:'https://nabzedigital.ir/',d:'کف بازه قیمت بدون رجیستری گزارش‌شده'},
+{m:'iPhone 17',c:'256GB',r:null,u:null,f:64200000,s:'https://www.shahrsakhtafzar.com/',d:'برآورد تعرفه منتشرشده؛ نه مبلغ قطعی همه روش‌ها'},
+{m:'iPhone 17 Pro',c:'256GB',r:null,u:null,f:99050000,s:'https://www.shahrsakhtafzar.com/',d:'برآورد تعرفه منتشرشده؛ نه مبلغ قطعی همه روش‌ها'},
+{m:'iPhone 17 Pro Max',c:'256GB',r:null,u:null,f:99700000,s:'https://www.shahrsakhtafzar.com/',d:'برآورد تعرفه منتشرشده؛ نه مبلغ قطعی همه روش‌ها'},
+{m:'iPhone 16',c:'128GB',r:null,u:219980000,f:null,s:'https://www.mobile.ir/phones/prices.aspx',d:'نمونه آگهی فروشگاه؛ وضعیت بدون رجیستر درج‌شده'},
+{m:'iPhone 17',c:'256GB',r:384980000,u:263980000,f:null,s:'https://www.mobile.ir/phones/prices.aspx',d:'نمونه آگهی‌های فروشگاهی؛ ظرفیت ۲۵۶ گیگ'}
+];
+let data=JSON.parse(localStorage.getItem('iprice_phones_v2')||'null')||initial;
+const money=n=>n==null?'—':new Intl.NumberFormat('fa-IR').format(n)+' تومان';
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function render(){let q=document.getElementById('q').value.toLowerCase(),c=document.getElementById('cap').value,st=document.getElementById('state').value;let a=data.filter(x=>(x.m.toLowerCase().includes(q))&&(!c||x.c===c)&&(!st||(st==='رجیستر شده'?x.r!=null:x.u!=null)));document.getElementById('rows').innerHTML=a.length?a.map(x=>`<tr><td>${esc(x.m)}</td><td>${esc(x.c)}</td><td>${money(x.r)}</td><td>${money(x.u)}</td><td>${money(x.f)}</td><td>${x.s?`<a href="${esc(x.s)}" target="_blank" rel="noopener">مشاهده</a>`:'—'}<div class="muted">${esc(x.d||'')}</div></td></tr>`).join(''):'<tr><td colspan="6" class="empty">موردی پیدا نشد.</td></tr>';document.getElementById('count').textContent=new Intl.NumberFormat('fa-IR').format(data.length);let prices=data.flatMap(x=>[x.r,x.u]).filter(x=>x!=null);document.getElementById('minPrice').textContent=prices.length?money(Math.min(...prices)):'—';document.getElementById('dateText').textContent='۲۹ آذر ۱۴۰۵ · نمونه داده';}
+function add(){let m=document.getElementById('model').value.trim();if(!m){alert('مدل را وارد کن');return}let v=id=>{let s=document.getElementById(id).value.replace(/[^\d۰-۹]/g,'').replace(/[۰-۹]/g,d=>'۰۱۲۳۴۵۶۷۸۹'.indexOf(d));return s?Number(s):null};data.push({m,c:document.getElementById('capacity').value,r:v('registered'),u:v('unregistered'),f:v('fee'),s:document.getElementById('source').value,d:document.getElementById('detail').value});localStorage.setItem('iprice_phones_v2',JSON.stringify(data));render();alert('ذخیره شد');}
+function backup(){let a=document.createElement('a'),b=new Blob([JSON.stringify(data,null,2)],{type:'application/json'});a.href=URL.createObjectURL(b);a.download='iprice-iphone-data.json';a.click();URL.revokeObjectURL(a.href);}
+function resetData(){if(confirm('داده‌های ویرایش‌شده پاک و نمونه اولیه بازگردانی شوند؟')){localStorage.removeItem('iprice_phones_v2');data=initial;render();}}
+render();
+</script></body></html>
